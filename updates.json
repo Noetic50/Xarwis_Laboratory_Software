@@ -13,7 +13,7 @@
       "version": "1.0.3.0",
       "published_at": "2026-12-20",
       "zip_url": "https://raw.githubusercontent.com/Noetic50/Xarwis_Laboratory_Software/main/releases/XarwisLab_Win7_Legacy_x86.zip",
-      "sha256": "41d5fad5e87f9a3624f97455322d673658361653a5239c901f9925acedd6b032",
+      "sha256": "58fca91b16ebc5933293a3f448af8bae3e73dd9d3fde28d9ee0624f1999eaedb",
       "size_mb": 9.36,
       "notes": "Draggable & resizable custom headers/footers, Collect Report WhatsApp notice + trace log, and one-click GitHub auto-updater."
     },
@@ -21,7 +21,7 @@
       "version": "1.0.2.0",
       "published_at": "2026-12-20",
       "zip_url": "https://raw.githubusercontent.com/Noetic50/Xarwis_Laboratory_Software/main/releases/XarwisLab_Store_x64.zip",
-      "sha256": "435421b60d458274eb765f3e8b7dade302a559a0cdc95e505e57fec71e78ed6e",
+      "sha256": "cda4f5f0c88e975aaf0042d9ed74efddccb4bdce553496f67f9f98a3a33ff40f",
       "size_mb": 15.4,
       "notes": "Draggable & resizable custom headers/footers, Collect Report WhatsApp notice + trace log, and one-click GitHub auto-updater."
     }
