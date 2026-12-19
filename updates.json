@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "releases_page_url": "https://github.com/Noetic50/Xarwis_Laboratory_Software",
+  "store_url": "ms-windows-store://search/?query=Xarwis+Lab",
+  "channels": {
+    "store_msix": {
+      "version": "1.0.2.0",
+      "published_at": "2026-12-20",
+      "notes": "Draggable & resizable custom headers/footers, Collect Report WhatsApp notice + full send trace log, and automatic update notifications.",
+      "store_url": "ms-windows-store://search/?query=Xarwis+Lab"
+    },
+    "legacy_win7": {
+      "version": "1.0.3.0",
+      "published_at": "2026-12-20",
+      "zip_url": "https://raw.githubusercontent.com/Noetic50/Xarwis_Laboratory_Software/main/releases/XarwisLab_Win7_Legacy_x86.zip",
+      "sha256": "c9598ac8c568e5201e18e717a7b0419133850d2439c88280d375506d6c129982",
+      "size_mb": 9.36,
+      "notes": "Draggable & resizable custom headers/footers, Collect Report WhatsApp notice + trace log, and one-click GitHub auto-updater."
+    },
+    "standalone": {
+      "version": "1.0.2.0",
+      "published_at": "2026-12-20",
+      "zip_url": "https://raw.githubusercontent.com/Noetic50/Xarwis_Laboratory_Software/main/releases/XarwisLab_Store_x64.zip",
+      "sha256": "c55e3e6c306664b79ca5780a9339cdfb5ed8ddc9d4d65ed5fc5d8388079dad45",
+      "size_mb": 15.4,
+      "notes": "Draggable & resizable custom headers/footers, Collect Report WhatsApp notice + trace log, and one-click GitHub auto-updater."
+    }
+  }
+}
