@@ -4,26 +4,26 @@
   "store_url": "ms-windows-store://search/?query=Xarwis+Lab",
   "channels": {
     "store_msix": {
-      "version": "1.0.3.0",
+      "version": "1.0.4.0",
       "published_at": "2026-12-20",
-      "notes": "OS-independent V2 Machine ID, draggable & resizable custom headers/footers, Collect Report WhatsApp notice + full send trace log, and automatic update notifications.",
+      "notes": "Critical data-loss & restore-hang protection: staged restore reads before clearing, isolated pre-restore safety snapshots, sibling Standalone/MSIX data auto-discovery, automatic Active-to-Archive volume view switching, and 15s restore progress safeguard.",
       "store_url": "ms-windows-store://search/?query=Xarwis+Lab"
     },
     "legacy_win7": {
-      "version": "1.0.3.0",
+      "version": "1.0.4.0",
       "published_at": "2026-12-20",
       "zip_url": "https://raw.githubusercontent.com/Noetic50/Xarwis_Laboratory_Software/main/releases/XarwisLab_Win7_Legacy_x86.zip",
-      "sha256": "58fca91b16ebc5933293a3f448af8bae3e73dd9d3fde28d9ee0624f1999eaedb",
+      "sha256": "9a8dc2437a9b68aa23128f95a1b02340330eb12946e0b6d52a7f26db8867b3bf",
       "size_mb": 9.36,
-      "notes": "OS-independent V2 Machine ID, draggable & resizable custom headers/footers, Collect Report WhatsApp notice + trace log, and one-click GitHub auto-updater."
+      "notes": "Critical data-loss & restore-hang protection: staged restore reads before clearing, isolated pre-restore safety snapshots, sibling Standalone/MSIX data auto-discovery, automatic Active-to-Archive volume view switching, and 15s restore progress safeguard."
     },
     "standalone": {
-      "version": "1.0.3.0",
+      "version": "1.0.4.0",
       "published_at": "2026-12-20",
       "zip_url": "https://raw.githubusercontent.com/Noetic50/Xarwis_Laboratory_Software/main/releases/XarwisLab_Store_x64.zip",
-      "sha256": "f1aacc38010da901fc1f9ede257d84b08a5fd2fb2f64ff2d6c39454d74697d08",
-      "size_mb": 15.4,
-      "notes": "OS-independent V2 Machine ID, draggable & resizable custom headers/footers, Collect Report WhatsApp notice + trace log, and one-click GitHub auto-updater."
+      "sha256": "bdca32d889057b2325e44659d2f01cd7ba8b2dfde731a5e0fdb5d588f36f5d80",
+      "size_mb": 15.41,
+      "notes": "Critical data-loss & restore-hang protection: staged restore reads before clearing, isolated pre-restore safety snapshots, sibling Standalone/MSIX data auto-discovery, automatic Active-to-Archive volume view switching, and 15s restore progress safeguard."
     }
   }
 }
