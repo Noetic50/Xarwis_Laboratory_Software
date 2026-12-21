@@ -4,26 +4,26 @@
   "store_url": "ms-windows-store://search/?query=Xarwis+Lab",
   "channels": {
     "store_msix": {
-      "version": "1.0.4.0",
-      "published_at": "2026-12-20",
-      "notes": "Critical data-loss & restore-hang protection: staged restore reads before clearing, isolated pre-restore safety snapshots, sibling Standalone/MSIX data auto-discovery, automatic Active-to-Archive volume view switching, and 15s restore progress safeguard.",
+      "version": "1.0.5.0",
+      "published_at": "2026-12-21",
+      "notes": "Automatic Male/Female/Child normal ranges (customizable per test + child age cutoff), signed Clock Reset recovery (XRWC1), and updated diagnostics.",
       "store_url": "ms-windows-store://search/?query=Xarwis+Lab"
     },
     "legacy_win7": {
-      "version": "1.0.4.0",
-      "published_at": "2026-12-20",
+      "version": "1.0.5.0",
+      "published_at": "2026-12-21",
       "zip_url": "https://raw.githubusercontent.com/Noetic50/Xarwis_Laboratory_Software/main/releases/XarwisLab_Win7_Legacy_x86.zip",
-      "sha256": "01267366b74a3862a0dec56852c1ecb4ebfa3622579835596949fd4db15c1c1e",
-      "size_mb": 9.36,
-      "notes": "Critical data-loss & restore-hang protection: staged restore reads before clearing, isolated pre-restore safety snapshots, sibling Standalone/MSIX data auto-discovery, automatic Active-to-Archive volume view switching, and 15s restore progress safeguard."
+      "sha256": "4dde628d94be29b9cf66a21e8b3517d64b57ad19dcb0c79031aceb5462e5411b",
+      "size_mb": 9.37,
+      "notes": "Automatic Male/Female/Child normal ranges (customizable per test + child age cutoff), signed Clock Reset recovery (XRWC1), and updated diagnostics."
     },
     "standalone": {
-      "version": "1.0.4.0",
-      "published_at": "2026-12-20",
+      "version": "1.0.5.0",
+      "published_at": "2026-12-21",
       "zip_url": "https://raw.githubusercontent.com/Noetic50/Xarwis_Laboratory_Software/main/releases/XarwisLab_Store_x64.zip",
-      "sha256": "28ab1fda87573012bc976f7b84f8f83ccefeac5cefb39181dc85bf97d4d4f0a0",
-      "size_mb": 15.41,
-      "notes": "Critical data-loss & restore-hang protection: staged restore reads before clearing, isolated pre-restore safety snapshots, sibling Standalone/MSIX data auto-discovery, automatic Active-to-Archive volume view switching, and 15s restore progress safeguard."
+      "sha256": "d6a496a7d3248abc6ca23031210d8d316160c4a237430c269b06b0ae5c30a1d6",
+      "size_mb": 15.43,
+      "notes": "Automatic Male/Female/Child normal ranges (customizable per test + child age cutoff), signed Clock Reset recovery (XRWC1), and updated diagnostics."
     }
   }
 }
