@@ -13,7 +13,7 @@
       "version": "1.0.6.0",
       "published_at": "2026-12-22",
       "zip_url": "https://github.com/Noetic50/Xarwis_Laboratory_Software/releases/download/v1.0.6.0/XarwisLab_Win7_Legacy_x86.zip",
-      "sha256": "dd168b9dbb54c265ad443bfc040d76e84e9c7c5f2e95cd3e578da5205a38f15c",
+      "sha256": "f6e7f186a5c4f14609b38425083c3a4c5ec6c718af3a8cf060af47614e9c2778",
       "size_mb": 9.37,
       "notes": "Compulsory clinic profile (Name, Phone, Address) with toggleable & draggable Phone Number on printed reports, Save-before-Print protection, Delete Password guard for removing saved payment logs or unticking saved tests, offline Delete Password reset via Machine ID, and lightweight background usage telemetry."
     },
@@ -21,7 +21,7 @@
       "version": "1.0.6.0",
       "published_at": "2026-12-22",
       "zip_url": "https://github.com/Noetic50/Xarwis_Laboratory_Software/releases/download/v1.0.6.0/XarwisLab_Store_x64.zip",
-      "sha256": "d09be89e7f5eaca54b554bf0d96f1db5fe05ca46145322bb3a025314bc45f415",
+      "sha256": "8d5c892eaee009312d174186a5a0e093d2a04fbca25351fe0ba19301f59779eb",
       "size_mb": 15.43,
       "notes": "Compulsory clinic profile (Name, Phone, Address) with toggleable & draggable Phone Number on printed reports, Save-before-Print protection, Delete Password guard for removing saved payment logs or unticking saved tests, offline Delete Password reset via Machine ID, and lightweight background usage telemetry."
     }
