@@ -4,26 +4,26 @@
   "store_url": "ms-windows-store://search/?query=Xarwis+Lab",
   "channels": {
     "store_msix": {
-      "version": "1.0.6.0",
-      "published_at": "2026-12-22",
-      "notes": "Compulsory clinic profile (Name, Phone, Address) with toggleable & draggable Phone Number on printed reports, Save-before-Print & Save-before-WhatsApp protection, Delete Password guard for removing saved payment logs or unticking saved tests, offline Delete Password reset via Machine ID, and lightweight background usage telemetry.",
+      "version": "1.0.7.0",
+      "published_at": "2026-12-27",
+      "notes": "Expanded default auto-calculations (3-Part CBC, 5-Part CBC, Kidney Profile), new default built-in tests (Kidney Profile, TSH, Homocysteine), pre-configured default test/package pricing with historical bill rate protection, Smart Multi-Line Paste from analyzer printouts/Excel, vertical Arrow/Enter test navigation, Reset All Tests/Prices/Packages/Print Theme buttons, and login support email update.",
       "store_url": "ms-windows-store://search/?query=Xarwis+Lab"
     },
     "legacy_win7": {
-      "version": "1.0.6.0",
-      "published_at": "2026-12-22",
-      "zip_url": "https://github.com/Noetic50/Xarwis_Laboratory_Software/releases/download/v1.0.6.0/XarwisLab_Win7_Legacy_x86_v1.0.6.0.zip",
-      "sha256": "f6e7f186a5c4f14609b38425083c3a4c5ec6c718af3a8cf060af47614e9c2778",
-      "size_mb": 9.37,
-      "notes": "Compulsory clinic profile (Name, Phone, Address) with toggleable & draggable Phone Number on printed reports, Save-before-Print & Save-before-WhatsApp protection, Delete Password guard for removing saved payment logs or unticking saved tests, offline Delete Password reset via Machine ID, and lightweight background usage telemetry."
+      "version": "1.0.7.0",
+      "published_at": "2026-12-27",
+      "zip_url": "https://github.com/Noetic50/Xarwis_Laboratory_Software/releases/download/v1.0.7.0/XarwisLab_Win7_Legacy_x86_v1.0.7.0.zip",
+      "sha256": "298e6fab0d22a742fc292df8891ea1b87e977dcd5d40d702e07fb6e4ca73c5a1",
+      "size_mb": 9.38,
+      "notes": "Expanded default auto-calculations (3-Part CBC, 5-Part CBC, Kidney Profile), new default built-in tests (Kidney Profile, TSH, Homocysteine), pre-configured default test/package pricing with historical bill rate protection, Smart Multi-Line Paste from analyzer printouts/Excel, vertical Arrow/Enter test navigation, Reset All Tests/Prices/Packages/Print Theme buttons, and login support email update."
     },
     "standalone": {
-      "version": "1.0.6.0",
-      "published_at": "2026-12-22",
-      "zip_url": "https://github.com/Noetic50/Xarwis_Laboratory_Software/releases/download/v1.0.6.0/XarwisLab_Store_x64_v1.0.6.0.zip",
-      "sha256": "8d5c892eaee009312d174186a5a0e093d2a04fbca25351fe0ba19301f59779eb",
-      "size_mb": 15.43,
-      "notes": "Compulsory clinic profile (Name, Phone, Address) with toggleable & draggable Phone Number on printed reports, Save-before-Print & Save-before-WhatsApp protection, Delete Password guard for removing saved payment logs or unticking saved tests, offline Delete Password reset via Machine ID, and lightweight background usage telemetry."
+      "version": "1.0.7.0",
+      "published_at": "2026-12-27",
+      "zip_url": "https://github.com/Noetic50/Xarwis_Laboratory_Software/releases/download/v1.0.7.0/XarwisLab_Store_x64_v1.0.7.0.zip",
+      "sha256": "0b7512e7b738ad0cbc077c05df13fd665f10211cf401625e28779514d322a935",
+      "size_mb": 15.44,
+      "notes": "Expanded default auto-calculations (3-Part CBC, 5-Part CBC, Kidney Profile), new default built-in tests (Kidney Profile, TSH, Homocysteine), pre-configured default test/package pricing with historical bill rate protection, Smart Multi-Line Paste from analyzer printouts/Excel, vertical Arrow/Enter test navigation, Reset All Tests/Prices/Packages/Print Theme buttons, and login support email update."
     }
   }
 }
