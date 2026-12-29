@@ -4,26 +4,26 @@
   "store_url": "ms-windows-store://search/?query=Xarwis+Lab",
   "channels": {
     "store_msix": {
-      "version": "1.0.7.0",
-      "published_at": "2026-12-27",
-      "notes": "Expanded default auto-calculations (3-Part CBC, 5-Part CBC, Kidney Profile), new default built-in tests (Kidney Profile, TSH, Homocysteine), pre-configured default test/package pricing with historical bill rate protection, Smart Multi-Line Paste from analyzer printouts/Excel, vertical Arrow/Enter test navigation, Reset All Tests/Prices/Packages/Print Theme buttons, and login support email update.",
+      "version": "1.0.8.0",
+      "published_at": "2026-12-29",
+      "notes": "Automatic local fallback when a configured WhatsApp PDF export folder is inaccessible, double-click and cooldown safeguards across Save/WhatsApp/Security actions, faster SQLite WAL and settings loading, and improved diagnostic volume date-range & close-watchdog reporting.",
       "store_url": "ms-windows-store://search/?query=Xarwis+Lab"
     },
     "legacy_win7": {
-      "version": "1.0.7.0",
-      "published_at": "2026-12-27",
-      "zip_url": "https://github.com/Noetic50/Xarwis_Laboratory_Software/releases/download/v1.0.7.0/XarwisLab_Win7_Legacy_x86_v1.0.7.0.zip",
-      "sha256": "298e6fab0d22a742fc292df8891ea1b87e977dcd5d40d702e07fb6e4ca73c5a1",
+      "version": "1.0.8.0",
+      "published_at": "2026-12-29",
+      "zip_url": "https://github.com/Noetic50/Xarwis_Laboratory_Software/releases/download/v1.0.8.0/XarwisLab_Win7_Legacy_x86_v1.0.8.0.zip",
+      "sha256": "ee6375fbf258a7268d2596f067dc456c0bf2a68f68dc0c76884acc0b4031d922",
       "size_mb": 9.38,
-      "notes": "Expanded default auto-calculations (3-Part CBC, 5-Part CBC, Kidney Profile), new default built-in tests (Kidney Profile, TSH, Homocysteine), pre-configured default test/package pricing with historical bill rate protection, Smart Multi-Line Paste from analyzer printouts/Excel, vertical Arrow/Enter test navigation, Reset All Tests/Prices/Packages/Print Theme buttons, and login support email update."
+      "notes": "Automatic local fallback when a configured WhatsApp PDF export folder is inaccessible, double-click and cooldown safeguards across Save/WhatsApp/Security actions, faster SQLite WAL and settings loading, and improved diagnostic volume date-range & close-watchdog reporting."
     },
     "standalone": {
-      "version": "1.0.7.0",
-      "published_at": "2026-12-27",
-      "zip_url": "https://github.com/Noetic50/Xarwis_Laboratory_Software/releases/download/v1.0.7.0/XarwisLab_Store_x64_v1.0.7.0.zip",
-      "sha256": "0b7512e7b738ad0cbc077c05df13fd665f10211cf401625e28779514d322a935",
-      "size_mb": 15.44,
-      "notes": "Expanded default auto-calculations (3-Part CBC, 5-Part CBC, Kidney Profile), new default built-in tests (Kidney Profile, TSH, Homocysteine), pre-configured default test/package pricing with historical bill rate protection, Smart Multi-Line Paste from analyzer printouts/Excel, vertical Arrow/Enter test navigation, Reset All Tests/Prices/Packages/Print Theme buttons, and login support email update."
+      "version": "1.0.8.0",
+      "published_at": "2026-12-29",
+      "zip_url": "https://github.com/Noetic50/Xarwis_Laboratory_Software/releases/download/v1.0.8.0/XarwisLab_Store_x64_v1.0.8.0.zip",
+      "sha256": "4ca0892ff645e9b0fb16847c14c430af30ea20c3be9da07cbcb8e3440747c9a4",
+      "size_mb": 15.45,
+      "notes": "Automatic local fallback when a configured WhatsApp PDF export folder is inaccessible, double-click and cooldown safeguards across Save/WhatsApp/Security actions, faster SQLite WAL and settings loading, and improved diagnostic volume date-range & close-watchdog reporting."
     }
   }
 }
