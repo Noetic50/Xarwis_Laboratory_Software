@@ -4,26 +4,26 @@
   "store_url": "ms-windows-store://search/?query=Xarwis+Lab",
   "channels": {
     "store_msix": {
-      "version": "1.0.9.0",
-      "published_at": "2027-01-01",
-      "notes": "Unified DB & custom-panel alias migration fixes, Pre-Restore Safety Backup deletion with password protection, UI filter selection highlight fix, Razorpay online payment recovery/checkout improvements, and expanded licensing/telemetry reliability safeguards.",
+      "version": "1.0.10.0",
+      "published_at": "2027-01-02",
+      "notes": "Saved-report edit lock under unified Patient Record Delete Password, 100-char private Patient Note, Re-Visit patient shortcut (Ctrl+S), separated Renal & KFT panels with adult CKD-EPI 2021 & pediatric CKiD U25 eGFR, Expense editing & Doctor Breakdown, offline Multi-Slot Lab Bench Timer, and improved sidebar Search + Date Filter.",
       "store_url": "ms-windows-store://search/?query=Xarwis+Lab"
     },
     "legacy_win7": {
-      "version": "1.0.9.0",
-      "published_at": "2027-01-01",
-      "zip_url": "https://github.com/Noetic50/Xarwis_Laboratory_Software/releases/download/v1.0.9.0/XarwisLab_Win7_Legacy_x86_v1.0.9.0.zip",
-      "sha256": "d77b517fa413e66ba5dbd3041cac86f378bd4315b8ec7bd050cc2be69ed88189",
-      "size_mb": 9.54,
-      "notes": "Unified DB & custom-panel alias migration fixes, Pre-Restore Safety Backup deletion with password protection, UI filter selection highlight fix, Razorpay online payment recovery/checkout improvements, and expanded licensing/telemetry reliability safeguards."
+      "version": "1.0.10.0",
+      "published_at": "2027-01-02",
+      "zip_url": "https://github.com/Noetic50/Xarwis_Laboratory_Software/releases/download/v1.0.10.0/XarwisLab_Win7_Legacy_x86_v1.0.10.0.zip",
+      "sha256": "e37c532a657d3f76013c98729bb488318dc3d0b462176b70a1db21fac657636a",
+      "size_mb": 9.56,
+      "notes": "Saved-report edit lock under unified Patient Record Delete Password, 100-char private Patient Note, Re-Visit patient shortcut (Ctrl+S), separated Renal & KFT panels with adult CKD-EPI 2021 & pediatric CKiD U25 eGFR, Expense editing & Doctor Breakdown, offline Multi-Slot Lab Bench Timer, and improved sidebar Search + Date Filter."
     },
     "standalone": {
-      "version": "1.0.9.0",
-      "published_at": "2027-01-01",
-      "zip_url": "https://github.com/Noetic50/Xarwis_Laboratory_Software/releases/download/v1.0.9.0/XarwisLab_Store_x64_v1.0.9.0.zip",
-      "sha256": "3b045046dffbdb5aae6562570b6db77a8e982a57d7780974f2c2fd6eb09c6eb2",
-      "size_mb": 15.62,
-      "notes": "Unified DB & custom-panel alias migration fixes, Pre-Restore Safety Backup deletion with password protection, UI filter selection highlight fix, Razorpay online payment recovery/checkout improvements, and expanded licensing/telemetry reliability safeguards."
+      "version": "1.0.10.0",
+      "published_at": "2027-01-02",
+      "zip_url": "https://github.com/Noetic50/Xarwis_Laboratory_Software/releases/download/v1.0.10.0/XarwisLab_Store_x64_v1.0.10.0.zip",
+      "sha256": "5ee8401fc25375d1a24f1c0959b235310d7435e3866ffa69fba1aa4cb0b2f9c2",
+      "size_mb": 15.64,
+      "notes": "Saved-report edit lock under unified Patient Record Delete Password, 100-char private Patient Note, Re-Visit patient shortcut (Ctrl+S), separated Renal & KFT panels with adult CKD-EPI 2021 & pediatric CKiD U25 eGFR, Expense editing & Doctor Breakdown, offline Multi-Slot Lab Bench Timer, and improved sidebar Search + Date Filter."
     }
   }
 }
